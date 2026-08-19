@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MediCarePlus - trusted medicines, vitamins and health products delivered fast." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%92%8A</text></svg>" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>MediCarePlus — Your Health, Our Priority</title>
+  </head>
+  <body>
+    <header data-navbar></header>
+
+    <main class="page bg-home">
+      <!-- Hero -->
+      <section class="hero">
+        <div data-floaties></div>
+        <div class="hero__inner">
+          <span class="pill pill--glass hero__badge">💊 Trusted online pharmacy</span>
+          <h1 class="hero__title animate-fade-in-up">
+            Your Health,<br /><span>Our Priority</span>
+          </h1>
+          <p class="hero__text animate-fade-in-up" style="animation-delay: 0.15s">
+            Genuine medicines, vitamins and everyday health essentials — verified by pharmacists and
+            delivered to your door in as little as 24 hours.
+          </p>
+          <div class="hero__actions animate-fade-in-up" style="animation-delay: 0.3s">
+            <a href="products.html" class="btn-gradient btn-gradient--lg">
+              <i data-icon="shopping-bag"></i> Shop Now
+            </a>
+            <a href="about.html" class="pill pill--glass pill--lg">Learn More</a>
+          </div>
+        </div>
+
+        <a href="#featured" class="scroll-cue">
+          Scroll Down
+          <i data-icon="chevron-down" class="animate-bounce"></i>
+        </a>
+      </section>
+
+      <!-- Featured products -->
+      <section id="featured" class="container section">
+        <div class="text-center" style="margin-bottom: 3rem">
+          <h2 class="section-title">✨ Featured Products</h2>
+          <div class="title-rule"></div>
+          <p class="lead" style="max-width: 36rem; margin-inline: auto">
+            Hand-picked bestsellers our customers reorder again and again.
+          </p>
+        </div>
+
+        <div class="grid grid-4" data-featured-grid></div>
+
+        <div class="text-center" style="margin-top: 3rem">
+          <a href="products.html" class="btn-ghost">View All Products →</a>
+        </div>
+      </section>
+
+      <!-- Trust strip -->
+      <section class="trust-strip">
+        <div class="container">
+          <h2 class="section-title text-center">
+            Join <span class="gradient-text">thousands</span> of satisfied customers
+          </h2>
+          <p class="lead text-center" style="max-width: 42rem; margin-inline: auto">
+            Safe, affordable healthcare shopping — backed by real pharmacists and a 24/7 emergency line.
+          </p>
+
+          <div class="grid grid-4" style="margin-top: 3rem" data-trust-grid></div>
+        </div>
+      </section>
+    </main>
+
+    <footer data-footer></footer>
+
+    <script src="js/icons.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/page-home.js"></script>
+  </body>
+</html>

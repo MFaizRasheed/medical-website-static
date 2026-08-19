@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Review your MediCarePlus cart and check out securely." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%92%8A</text></svg>" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Cart — MediCarePlus</title>
+  </head>
+  <body>
+    <header data-navbar></header>
+
+    <main class="page bg-cart">
+      <!-- Empty state -->
+      <section class="cart-empty" data-cart-empty hidden>
+        <div class="card cart-empty__inner animate-fade-in-up">
+          <span class="cart-empty__icon"><i data-icon="package-open"></i></span>
+          <h1>Your cart is empty</h1>
+          <p>Looks like you have not added any medicines yet. Let&apos;s fix that.</p>
+          <a href="products.html" class="btn-gradient">🛍️ Continue Shopping</a>
+        </div>
+      </section>
+
+      <!-- Filled cart -->
+      <div data-cart-filled hidden>
+        <section class="page-header page-header--cart">
+          <h1><i data-icon="shopping-cart"></i> Your Shopping Cart</h1>
+          <p>Review your items and proceed to checkout</p>
+        </section>
+
+        <div class="container cart-grid" style="padding-block: 3rem">
+          <div>
+            <div class="cart-toolbar">
+              <p data-item-count></p>
+              <button type="button" class="link-danger" data-clear-cart>Clear cart</button>
+            </div>
+            <div class="cart-items" data-cart-items></div>
+          </div>
+
+          <aside class="summary-wrap">
+            <div class="card summary">
+              <h2>Order Summary</h2>
+
+              <dl class="summary__lines">
+                <div class="summary__row">
+                  <dt>Subtotal</dt>
+                  <dd data-subtotal></dd>
+                </div>
+                <div class="summary__row summary__row--promo" data-promo-row hidden>
+                  <dt>
+                    <i data-icon="tag"></i>
+                    <span data-promo-code></span>
+                    <button type="button" class="promo-remove" data-remove-promo aria-label="Remove promo code">
+                      <i data-icon="x"></i>
+                    </button>
+                  </dt>
+                  <dd data-discount></dd>
+                </div>
+                <div class="summary__row">
+                  <dt data-tax-label>Tax</dt>
+                  <dd data-tax></dd>
+                </div>
+              </dl>
+
+              <div class="divider"></div>
+
+              <div class="summary__total">
+                <span>Total Amount</span>
+                <span class="price gradient-text" data-total></span>
+              </div>
+
+              <form class="promo-form" data-promo-form>
+                <label for="promo">Promo code</label>
+                <div class="promo-form__row">
+                  <input id="promo" class="input-pill" placeholder="MEDICARE10" />
+                  <button type="submit" class="btn-gradient btn-gradient--sm">Apply Code</button>
+                </div>
+                <p class="promo-feedback" data-promo-feedback></p>
+                <p class="promo-hint">Try <strong>MEDICARE10</strong>, HEALTH20 or FREESHIP.</p>
+              </form>
+
+              <button type="button" class="btn-gradient checkout-btn" data-checkout>
+                <i data-icon="shield-check"></i> Secure Checkout
+              </button>
+
+              <a href="products.html" class="continue-link">← Continue Shopping</a>
+
+              <div class="trust-row">
+                <div><i data-icon="shield-check"></i><span>100% Secure</span></div>
+                <div><i data-icon="truck"></i><span>Fast Delivery</span></div>
+                <div><i data-icon="refresh-ccw"></i><span>Easy Returns</span></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Checkout confirmation modal -->
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="order-confirmed" data-modal hidden>
+        <div class="card modal__box animate-fade-in-up">
+          <span class="modal__icon"><i data-icon="check-circle-2"></i></span>
+          <h3 id="order-confirmed">Order Confirmed!</h3>
+          <p>
+            Thanks for shopping with MediCarePlus. Your order of
+            <strong style="color: var(--teal)" data-order-total></strong> is being prepared and will
+            arrive within 24–48 hours.
+          </p>
+          <button type="button" class="btn-gradient" data-modal-done>Done</button>
+        </div>
+      </div>
+    </main>
+
+    <footer data-footer></footer>
+
+    <script src="js/icons.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/page-cart.js"></script>
+  </body>
+</html>

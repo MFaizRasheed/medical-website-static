@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact MediCarePlus — questions about an order or a medicine? Our team is here." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%92%8A</text></svg>" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Contact — MediCarePlus</title>
+  </head>
+  <body>
+    <header data-navbar></header>
+
+    <main class="page bg-contact">
+      <section class="page-header page-header--contact">
+        <h1>📇 Get In Touch</h1>
+        <p>Questions about an order or a medicine? Our team is here.</p>
+      </section>
+
+      <div class="container contact-grid" style="padding-block: 4rem">
+        <form class="card contact-form" id="contact-form" novalidate>
+          <h2>Send us a message</h2>
+          <p>We usually reply within 4 working hours.</p>
+
+          <div class="alert-success animate-fade-in-up" data-form-success hidden>
+            <i data-icon="check-circle-2"></i>
+            <span>Thanks! Your message has been received — we&apos;ll be in touch shortly.</span>
+          </div>
+
+          <div class="form-fields">
+            <div class="field">
+              <label for="name">Your Name</label>
+              <input id="name" name="name" class="input-pill" placeholder="Jane Doe" />
+              <p class="field-error" data-error-for="name"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" class="input-pill" placeholder="jane@example.com" />
+              <p class="field-error" data-error-for="email"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" class="textarea" placeholder="How can we help?"></textarea>
+              <p class="field-error" data-error-for="message"></p>
+            </div>
+
+            <button type="submit" class="btn-gradient btn-gradient--block">
+              <i data-icon="send"></i> Send Message
+            </button>
+          </div>
+        </form>
+
+        <aside class="info-list">
+          <div class="info-list" data-info-cards></div>
+
+          <div class="emergency-card">
+            <div class="emergency-card__head">
+              <i data-icon="siren"></i>
+              <h3>24/7 Emergency Service</h3>
+            </div>
+            <p>Urgent medicine needed outside opening hours? Call our emergency pharmacist line any time.</p>
+            <strong>+1 (555) 911-0000</strong>
+          </div>
+
+          <div class="card" style="overflow: hidden">
+            <div class="map-placeholder">
+              <div>
+                <i data-icon="map-pin" class="animate-float"></i>
+                <p>124 Wellness Avenue</p>
+                <small>Health District, NY 10021</small>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer data-footer></footer>
+
+    <script src="js/icons.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/page-contact.js"></script>
+  </body>
+</html>
